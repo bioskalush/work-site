@@ -98,8 +98,8 @@ a:focus-visible,button:focus-visible,input:focus-visible+span{outline:3px solid 
 .bars{background:var(--dark);border-radius:12px;padding:9px;display:grid;gap:6px;font-size:.875rem}
 .bars div{display:flex;align-items:center;gap:10px;background:#2a3037;border-radius:7px;padding:6px 10px}
 .bars span{width:58px}
-.bars i{flex:1;height:16px;border-radius:2px;background:repeating-linear-gradient(90deg,#62d6a0 0 7px,#2a3037 7px 9px)}
-.bars .hit{background:linear-gradient(90deg,transparent 70%,#ff7a59 70% 77%,transparent 77%),repeating-linear-gradient(90deg,#62d6a0 0 7px,#2a3037 7px 9px)}
+.bars i{flex:1;height:16px;border-radius:2px;background:repeating-linear-gradient(90deg,#62d6a0 0,#62d6a0 7px,#2a3037 7px,#2a3037 9px)}
+.bars .hit{background:linear-gradient(90deg,transparent 70%,#ff7a59 70%,#ff7a59 77%,transparent 77%),repeating-linear-gradient(90deg,#62d6a0 0,#62d6a0 7px,#2a3037 7px,#2a3037 9px)}
 .q{display:flex;gap:10px;align-items:center;background:#fff;color:var(--dark);border-radius:99px;padding:11px 18px}
 .q svg{width:19px;height:19px}
 .res{background:#fff;color:var(--dark);border-radius:13px;padding:13px 16px}
