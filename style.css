@@ -60,6 +60,7 @@ a:focus-visible,button:focus-visible,input:focus-visible+span{outline:3px solid 
 .stack{font:400 .875rem/1.5 JB,ui-monospace,monospace;color:var(--soft);margin-top:20px}
 .links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:20px;font-weight:600}
 .links span{color:var(--soft);font-weight:400}
+.ar path{stroke:currentColor}
 .ar{display:inline-block;width:.9em;height:.9em;margin-left:.3em;vertical-align:-.04em}
 .pic{position:relative;border-radius:22px;overflow:hidden}
 .pic img{width:100%;border-radius:12px}
@@ -132,7 +133,8 @@ a:focus-visible,button:focus-visible,input:focus-visible+span{outline:3px solid 
 #calculator{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,430px);gap:clamp(28px,4vw,64px);align-items:start}
 .nojs{font-size:1.1875rem}
 .cf{display:grid;gap:40px;min-width:0}
-legend{padding:0;width:100%}
+legend{display:block;padding:0;width:100%}
+.lg{white-space:nowrap}
 .lg,#sum h3{display:flex;align-items:center;gap:12px;font-size:1.5rem;font-weight:700;letter-spacing:-.02em;padding:0;margin-bottom:16px}
 .lg span,#sum h3 span{flex:none;width:34px;height:34px;border-radius:9px;background:var(--dark);color:var(--acc);font-size:1.0625rem;display:grid;place-items:center;letter-spacing:0;line-height:34px;text-align:center}
 .og+.og{margin-top:18px}
@@ -167,7 +169,7 @@ legend{padding:0;width:100%}
 .ct dt{width:96px;flex:none;color:var(--soft)}
 .ct dd{min-width:0;overflow-wrap:anywhere}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;padding:26px var(--pad) 34px;border-top:1px solid var(--line);color:var(--soft)}
-.fm{display:flex;flex-wrap:wrap;gap:8px 24px}
+.fm{display:flex;gap:8px 24px;flex:none;white-space:nowrap}
 
 @media (max-width:1020px){
 .b3{grid-template-columns:minmax(0,1fr)}
@@ -208,7 +210,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;p
 .pop{font-size:.875rem;left:4%;bottom:6%;padding-right:50px}
 .o{max-width:100%}
 .og .o span{padding:11px 13px}
-footer{flex-direction:column}
+footer{flex-direction:column}.fm{flex-wrap:wrap}
 }
 @media (max-width:350px){.me{font-size:1rem}.lang a{padding:7px 6px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
