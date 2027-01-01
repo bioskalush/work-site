@@ -36,7 +36,7 @@ function page(L) {
   const services = GROUPS.map(g => `
 <div class="group" id="s-${g.id}"><div class="ghead">${art[g.id]}<h3>${x(g.name)}</h3></div><ul class="rows">${g.items.map(id => {
     const s = SERVICES[id];
-    const sm = s.samples ? `<p class="sm">${u.sample} ${s.samples.map(([a, n]) => `<a href="#${a}">${x(n)}</a>`).join(', ')}</p>`
+    const sm = s.samples ? `<p class="sm">${u.sample} ${s.samples.map(([a, n]) => a ? `<a href="#${a}">${x(n)}</a>` : x(n)).join(', ')}</p>`
       : s.own ? `<p class="sm">${u.sample} ${x(s.own)}</p>` : s.noSample ? '' : `<p class="sm">${u.forYou}</p>`;
     return `<li><div class="rt"><h4>${x(s.name)}</h4><p>${x(s.text)}</p>${sm}</div><p class="pr" data-price="${id}">${esc(priceText(P.services[id], app, L))}</p><a class="pick" href="#calc" data-pick="${id}" aria-label="${u.count}: ${x(s.name)}">${u.count}</a></li>`;
   }).join('')}</ul></div>`).join('');

@@ -51,9 +51,9 @@ export const WORKS = {
     name: t('Мовник', 'Movnyk', 'Мовник'),
     what: t('Сайт, застосунок у Telegram і бот для тих, хто переїхав і вчить мову країни.', 'A website, a Telegram app and a bot for people who have moved and are learning the local language.', 'Сайт, приложение в Telegram и бот для тех, кто переехал и учит язык страны.'),
     task: t('Дати людині заговорити в лікаря, у банку чи на роботі, не встановлюючи ще одну програму.', 'Help people speak up at the doctor’s, the bank or work without installing one more app.', 'Помочь человеку заговорить у врача, в банке или на работе, не устанавливая ещё одну программу.'),
-    done: t('Короткі уроки, розмовна практика й розмовник на 13 ситуацій. Працює в Telegram і в браузері, сайт чотирма мовами, оплата просто в Telegram. Сервер, щоденні копії й сповіщення про збої теж на мені.', 'Short lessons, speaking practice and a phrasebook for 13 situations. It runs in Telegram and in the browser, the site is in four languages, and payment happens inside Telegram. The server, daily backups and failure alerts are mine too.', 'Короткие уроки, разговорная практика и разговорник на 13 ситуаций. Работает в Telegram и в браузере, сайт на четырёх языках, оплата прямо в Telegram. Сервер, ежедневные копии и уведомления о сбоях тоже на мне.'),
+    done: t('Короткі уроки, розмовна практика й розмовник на 13 ситуацій. Зроблено для Telegram і браузера, сайт чотирма мовами, оплата просто в Telegram. Сервер, щоденні копії й сповіщення про збої теж на мені.', 'Short lessons, speaking practice and a phrasebook for 13 situations. Built for Telegram and the browser, the site is in four languages, and payment happens inside Telegram. The server, daily backups and failure alerts are mine too.', 'Короткие уроки, разговорная практика и разговорник на 13 ситуаций. Сделано для Telegram и браузера, сайт на четырёх языках, оплата прямо в Telegram. Сервер, ежедневные копии и уведомления о сбоях тоже на мне.'),
     stack: 'React, TypeScript, Python, FastAPI, Docker',
-    links: [['https://movnyk.fun', t('Відкрити сайт', 'Open the website', 'Открыть сайт')], ['https://t.me/Limba_Teacher_bot', t('Відкрити в Telegram', 'Open in Telegram', 'Открыть в Telegram')]],
+    links: [],
   },
   adm: {
     name: t('ADM Tools', 'ADM Tools', 'ADM Tools'),
@@ -168,7 +168,7 @@ export const SERVICES = {
     name: t('Застосунок у Telegram', 'Telegram app', 'Приложение в Telegram'),
     text: t('Повноцінний застосунок, який відкривається прямо в Telegram. Встановлювати нічого не треба.', 'A full app that opens right inside Telegram. Nothing to install.', 'Полноценное приложение, которое открывается прямо в Telegram. Устанавливать ничего не нужно.'),
     sizes: [t('Один головний екран', 'One main screen', 'Один главный экран'), t('Кілька розділів і профілі', 'Several sections and profiles', 'Несколько разделов и профили'), t('Ролі, база даних, керування', 'Roles, a database, an admin area', 'Роли, база данных, управление')],
-    extras: ['lang2', 'lang3', 'pay', 'host'], samples: [['movnyk', t('Мовник', 'Movnyk', 'Мовник')]],
+    extras: ['lang2', 'lang3', 'pay', 'host'], samples: [['', t('Мовник', 'Movnyk', 'Мовник')]],
   },
   android: {
     name: t('Застосунок для Android', 'Android app', 'Приложение для Android'),
